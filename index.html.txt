@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+
+  <div class="challenge">
+    <h3>Le Jardin Secret <span class="points">(3 pts)</span></h3>
+    <p>Photographiez une plante, une fleur ou un végétal étrange.</p>
+  </div>
+
+  <div class="challenge">
+    <h3>Les Bâtisseurs <span class="points">(2 pts)</span></h3>
+    <p>Capturez des colonnes, des murs et le ciel.</p>
+  </div>
+
+  <h2>⚔️ Défis Intermédiaires</h2>
+
+  <div class="challenge">
+    <h3>Le Fantôme du Moine <span class="points">(3 pts)</span></h3>
+    <p>Un membre pose comme un moine mystérieux.</p>
+  </div>
+
+  <div class="challenge">
+    <h3>La Photo Impossible <span class="points">(5 pts)</span></h3>
+    <p>Créez une illusion d'optique avec l'abbaye.</p>
+  </div>
+
+  <div class="challenge">
+    <h3>Traces de Guerre <span class="points">(3 pts)</span></h3>
+    <p>Photographiez une marque historique ou ancienne.</p>
+  </div>
+
+  <div class="challenge">
+    <h3>Le Gardien de Vauclair <span class="points">(2 pts)</span></h3>
+    <p>Photographiez un animal vivant.</p>
+  </div>
+
+  <h2>🏰 Défis Difficiles</h2>
+
+  <div class="challenge">
+    <h3>Alphabet Médiéval <span class="points">(8 pts)</span></h3>
+    <p>Former le mot VAUCLAIR avec la nature ou les pierres.</p>
+  </div>
+
+  <div class="challenge">
+    <h3>Le Détail Caché <span class="points">(4 pts)</span></h3>
+    <p>Photographiez un détail discret de l'abbaye.</p>
+  </div>
+
+  <div class="challenge">
+    <h3>La Photo Légendaire <span class="points">(10 pts)</span></h3>
+    <p>Réalisez la photo parfaite de Vauclair.</p>
+  </div>
+
+  <h2>🎲 Défis Bonus</h2>
+
+  <div class="challenge"><h3>Le Dragon de Vauclair (3 pts)</h3></div>
+  <div class="challenge"><h3>Le Cri du Chevalier (4 pts)</h3></div>
+  <div class="challenge"><h3>La Statue Humaine (3 pts)</h3></div>
+  <div class="challenge"><h3>Le Cœur Caché (4 pts)</h3></div>
+  <div class="challenge"><h3>Le Panorama Épique (5 pts)</h3></div>
+  <div class="challenge"><h3>Le Meme de Vauclair (4 pts)</h3></div>
+  <div class="challenge"><h3>Le Selfie Médiéval (2 pts)</h3></div>
+  <div class="challenge"><h3>Le Fantôme Flou (5 pts)</h3></div>
+  <div class="challenge"><h3>Le POV du Moine (4 pts)</h3></div>
+  <div class="challenge"><h3>La Réunion Secrète (3 pts)</h3></div>
+
+  <div class="footer">
+    Application PWA — Les Mystères de Vauclair
+  </div>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('service-worker.js');
+    }
+  </script>
+
+</body>
+</html>
